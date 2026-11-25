@@ -1,0 +1,19 @@
+{
+    "name": "com.funtap.global.sdk.analytic",
+    "rootNamespace": "",
+    "references": [
+        "com.funtap.global.sdk",
+        "com.funtap.global.sdk.config",
+        "MaxSdk.Scripts",
+        "AppsFlyer"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "com.funtap.global.sdk.personalization",
+    "rootNamespace": "",
+    "references": [
+        "GUID:5b34060627b110744af1cfc392a87e6a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

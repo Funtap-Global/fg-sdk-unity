@@ -1,0 +1,23 @@
+{
+    "name": "com.funtap.global.sdk.Editor",
+    "rootNamespace": "FunGlobalSDK.Public.Editor",
+    "references": [
+        "com.funtap.global.sdk.config",
+        "MaxSdk.Scripts.IntegrationManager.Editor",
+        "MaxSdk.Scripts",
+        "",
+        "com.funtap.global.sdk.iap",
+        "com.funtap.global.sdk"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

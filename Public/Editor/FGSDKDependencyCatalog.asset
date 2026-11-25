@@ -1,0 +1,198 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 409bd5b320ed1804a8936f1090e3562e, type: 3}
+  m_Name: FGSDKDependencyCatalog
+  m_EditorClassIdentifier: 
+  _modules:
+  - Id: nativeadvance
+    DisplayName: FGSDK Native Advance
+    Description: 
+    Kind: 1
+    DefineSymbol: 
+    InstallSource: 1
+    UpmPackageId: com.funtap.global.sdk.unity.nativeadvance
+    DownloadUrl: 
+    RemoveFolder: 
+    FilePaths: []
+    TypeNames: []
+    RequiredVersion: 
+    VersionFilePath: 
+    VersionMember: 
+  _thirdParties:
+  - Id: applovin_max
+    DisplayName: AppLovin MAX
+    Description: MAX mediation platform for mobile ads monetization.
+    Kind: 0
+    DefineSymbol: APPLOVIN_MAX_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-AppLovin-MAX-Unity-Plugin-8.6.0-Android-13.6.0-iOS-13.6.0.unitypackage
+    RemoveFolder: Assets/MaxSdk
+    FilePaths:
+    - Assets/MaxSdk/Scripts/MaxSdk.cs
+    TypeNames:
+    - MaxSdk
+    - MaxSdkBase
+    - MaxSdkCallbacks
+    RequiredVersion: '>=8.6.0'
+    VersionFilePath: 
+    VersionMember: MaxSdk:Version
+  - Id: admob
+    DisplayName: Google AdMob
+    Description: Google Mobile Ads SDK for banner, interstitial, and rewarded ads.
+    Kind: 0
+    DefineSymbol: GOOGLE_MOBILE_ADS_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-GoogleMobileAds-v11.0.0.unitypackage
+    RemoveFolder: Assets/GoogleMobileAds
+    FilePaths:
+    - Assets/GoogleMobileAds/GoogleMobileAds.dll
+    TypeNames:
+    - GoogleMobileAds.Ump.Api.ConsentRequestParameters
+    RequiredVersion: '>=11.0.0'
+    VersionFilePath: 
+    VersionMember: GoogleMobileAds.Api.MobileAds:GetVersion
+  - Id: appsflyer
+    DisplayName: AppsFlyer
+    Description: Mobile attribution & marketing analytics platform.
+    Kind: 0
+    DefineSymbol: APPSFLYER_SDK_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-Appsflyer-unity-plugin-6.17.81.unitypackage
+    RemoveFolder: Assets/AppsFlyer
+    FilePaths:
+    - Assets/AppsFlyer/AppsFlyer.cs
+    TypeNames:
+    - AppsFlyerSDK.AppsFlyer
+    - AppsFlyerSDK.IAppsFlyerConversionData
+    RequiredVersion: '>=6.17.81'
+    VersionFilePath: 
+    VersionMember: AppsFlyerSDK.AppsFlyer:kAppsFlyerPluginVersion
+  - Id: adjust
+    DisplayName: Adjust
+    Description: Mobile attribution & marketing analytics platform.
+    Kind: 0
+    DefineSymbol: ADJUST_SDK_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-Adjust_v5.5.1.unitypackage
+    RemoveFolder: Assets/Adjust
+    FilePaths:
+    - Assets/Adjust/Scripts/Adjust.cs
+    TypeNames:
+    - AdjustSdk.Adjust
+    - AdjustSdk.AdjustConfig
+    - AdjustSdk.AdjustUtils
+    RequiredVersion: '>=5.5.1'
+    VersionFilePath: Assets/Adjust/package.json
+    VersionMember: 
+  - Id: facebook
+    DisplayName: Facebook SDK
+    Description: Facebook analytics, login, and app events integration.
+    Kind: 0
+    DefineSymbol: FACEBOOK_SDK_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-Facebook-unity-sdk-18.0.0_ios-18.0.1.unitypackage
+    RemoveFolder: Assets/FacebookSDK
+    FilePaths:
+    - Assets/FacebookSDK/Plugins/Facebook.Unity.dll
+    TypeNames:
+    - Facebook.Unity.FB
+    - Facebook.Unity.AccessToken
+    RequiredVersion: '>=18.0.0'
+    VersionFilePath: 
+    VersionMember: Facebook.Unity.FacebookSdkVersion:Build
+  - Id: firebase_analytic
+    DisplayName: Firebase Analytics
+    Description: Firebase analytics.
+    Kind: 0
+    DefineSymbol: FIREBASE_ANALYTIC_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-FirebaseAnalytics-13.9.0.unitypackage
+    RemoveFolder: Assets/Firebase
+    FilePaths:
+    - Assets/Firebase/Plugins/Firebase.Analytics.dll
+    TypeNames:
+    - Firebase.Analytics.FirebaseAnalytics
+    RequiredVersion: '>=13.9.0'
+    VersionFilePath: 
+    VersionMember: Firebase.VersionInfo:SdkVersion
+  - Id: firebase_remoteconfig
+    DisplayName: Firebase Remote Config
+    Description: Firebase remote config.
+    Kind: 0
+    DefineSymbol: FIREBASE_REMOTECONFIG_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-FirebaseRemoteConfig-13.9.0.unitypackage
+    RemoveFolder: Assets/Firebase
+    FilePaths:
+    - Assets/Firebase/Plugins/Firebase.RemoteConfig.dll
+    TypeNames:
+    - Firebase.RemoteConfig.FirebaseRemoteConfig
+    RequiredVersion: '>=13.9.0'
+    VersionFilePath: 
+    VersionMember: Firebase.VersionInfo:SdkVersion
+  - Id: firebase_crashlytic
+    DisplayName: Firebase Crashlytic
+    Description: Firebase crash reporting.
+    Kind: 0
+    DefineSymbol: FIREBASE_CRASHLYTIC_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-FirebaseCrashlytics-13.9.0.unitypackage
+    RemoveFolder: Assets/Firebase
+    FilePaths:
+    - Assets/Firebase/Plugins/Firebase.Crashlytics.dll
+    TypeNames:
+    - Firebase.Crashlytics.FirebaseCrashlyticsFrame
+    RequiredVersion: '>=13.9.0'
+    VersionFilePath: 
+    VersionMember: Firebase.VersionInfo:SdkVersion
+  - Id: firebase_messaging
+    DisplayName: Firebase Messaging
+    Description: Firebase Messaging.
+    Kind: 0
+    DefineSymbol: FIREBASE_MESSAGING_ENABLE
+    InstallSource: 2
+    UpmPackageId: 
+    DownloadUrl: https://download.funtapglobal.com/thirdparty-sdk/v0-0-2/FgSdk-v0.0.2-FirebaseMessaging-13.9.0.unitypackage
+    RemoveFolder: Assets/Firebase
+    FilePaths:
+    - Assets/Firebase/Plugins/Firebase.Messaging.dll
+    TypeNames:
+    - Firebase.Messaging.FirebaseMessage
+    - Firebase.Messaging.FirebaseMessaging
+    RequiredVersion: '>=13.9.0'
+    VersionFilePath: 
+    VersionMember: Firebase.VersionInfo:SdkVersion
+  - Id: unity_iap
+    DisplayName: IAP Package
+    Description: Unity In-app Purchase.
+    Kind: 0
+    DefineSymbol: UNITY_IAP_ENABLE
+    InstallSource: 1
+    UpmPackageId: com.unity.purchasing
+    DownloadUrl: 
+    RemoveFolder: 
+    FilePaths: []
+    TypeNames:
+    - UnityEngine.Purchasing.Product
+    - UnityEngine.Purchasing.StoreController
+    - UnityEngine.Purchasing.UnityIAPServices
+    RequiredVersion: '>= 5.2.0'
+    VersionFilePath: 
+    VersionMember: 

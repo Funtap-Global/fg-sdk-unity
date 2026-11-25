@@ -1,0 +1,17 @@
+{
+    "name": "com.funtap.global.sdk",
+    "rootNamespace": "",
+    "references": [
+        "com.funtap.global.sdk.config",
+        "Unity.Advertisement.IosSupport"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

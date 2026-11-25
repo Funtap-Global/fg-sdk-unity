@@ -1,0 +1,22 @@
+{
+    "name": "com.funtap.global.sdk.analytic.Editor",
+    "rootNamespace": "",
+    "references": [
+        "com.funtap.global.sdk.analytic",
+        "com.funtap.global.sdk.config",
+        "AppsFlyer",
+        "MaxSdk.Scripts",
+        "MaxSdk.Scripts.IntegrationManager.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

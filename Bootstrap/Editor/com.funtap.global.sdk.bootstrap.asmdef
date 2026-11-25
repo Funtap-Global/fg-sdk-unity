@@ -1,0 +1,18 @@
+{
+    "name": "com.funtap.global.sdk.bootstrap.Editor",
+    "rootNamespace": "",
+    "references": [
+        "com.funtap.global.sdk.config"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

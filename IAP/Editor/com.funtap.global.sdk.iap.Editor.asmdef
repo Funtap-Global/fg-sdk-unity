@@ -1,0 +1,20 @@
+﻿{
+    "name": "com.funtap.global.sdk.iap.Editor",
+    "rootNamespace": "",
+    "references": [
+        "com.funtap.global.sdk.iap",
+        "com.funtap.global.sdk"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
+

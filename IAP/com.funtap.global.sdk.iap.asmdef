@@ -1,0 +1,19 @@
+{
+    "name": "com.funtap.global.sdk.iap",
+    "rootNamespace": "",
+    "references": [
+        "com.funtap.global.sdk",
+        "Unity.Purchasing",
+        "Unity.Services.Core",
+        "com.funtap.global.sdk.config"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
