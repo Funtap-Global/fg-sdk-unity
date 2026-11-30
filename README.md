@@ -24,19 +24,6 @@ Dùng SSH thì:
 
 Phần sau dấu `#` là **tag**. Đổi tag là đổi bản SDK.
 
-### Ba thứ phải biết trước khi cài
-
-**1. Repo đang private.** Unity chạy `git` ở chế độ không có terminal — git mà hỏi mật khẩu là Unity chết lặng, không có chỗ nhập. Nên credential phải nằm sẵn trên máy trước khi bấm cài:
-
-- **SSH** — key không đặt passphrase, hoặc đã nạp vào `ssh-agent`.
-- **HTTPS** — Git Credential Manager đã lưu sẵn PAT (thử `git ls-remote https://github.com/ducta-fg-dev/fg-sdk.git`, chạy im lặng là xong).
-
-Máy CI cũng cần đúng thứ đó.
-
-**2. Phải có `git` trong PATH**, bản 2.14 trở lên. Unity gọi git của hệ thống chứ không tự mang theo.
-
-**3. Bỏ `#tag` là lấy HEAD của branch mặc định, KHÔNG phải bản mới nhất.** Git URL không có khái niệm "latest" như npm registry. Không ghi tag là nhận đúng commit cuối trên `main`, kể cả khi đó là code đang làm dở. **Luôn ghi tag khi cài vào project game.**
-
 ---
 
 ## Các bản đã phát hành
