@@ -2,10 +2,6 @@
 
 SDK cho game mobile Funtap: quảng cáo (AppLovin MAX + AdMob backfill), tracking (AppsFlyer, Firebase), Remote Config, Crashlytics, IAP, consent (UMP + ATT), deeplink.
 
-Namespace gốc: `FunGlobalSDK`. Package id: `com.funtap.global.sdk`.
-
-> **Repo này là bản phát hành, không phải nơi phát triển.** Code gốc nằm ở GitLab nội bộ (`git.mobgame.mobi/ftgames/fg-sdk`) cùng project demo để test. Repo này chỉ chứa riêng thư mục package, root là `package.json`, để Unity cài thẳng bằng git URL mà không phải kéo cả project về.
-
 ---
 
 ## Cài vào project
@@ -44,7 +40,6 @@ Lịch sử thay đổi đầy đủ: [CHANGELOG.md](CHANGELOG.md).
 - Dependency tự kéo theo: `com.unity.nuget.newtonsoft-json` 3.2.1, `com.unity.ads.ios-support` 1.0.1.
 - **8 SDK bên thứ 3** (AppLovin MAX, AdMob, AppsFlyer, Firebase Analytics / Remote Config / Crashlytics / Messaging, Unity IAP) **không nằm trong package này**. Cài qua **FGSDK > FGSDK Manager > tab General**, cài lần lượt từng gói một — làm vậy mới đúng bộ version đã test khớp nhau.
 
-Sau khi cài package, mở **FGSDK > FGSDK Manager** rồi theo thứ tự: cài SDK bên thứ 3 → **FGSDK > Fetch Config** kéo config → **FGSDK > Setting > Android Setting** (và **iOS Setting** nếu build iOS) → **FGSDK > Create Sdk Prefab To Scene(Init Manual)** đặt prefab vào scene build index 0.
 
 ---
 
