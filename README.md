@@ -9,13 +9,13 @@ SDK cho game mobile Funtap: quảng cáo (AppLovin MAX + AdMob backfill), tracki
 Mở `Packages/manifest.json`, thêm vào `dependencies`:
 
 ```json
-"com.funtap.global.sdk": "https://github.com/ducta-fg-dev/fg-sdk.git#4.1.4"
+"com.funtap.global.sdk": "https://github.com/Funtap-Global/fg-sdk-unity.git#4.1.4"
 ```
 
 Dùng SSH thì:
 
 ```json
-"com.funtap.global.sdk": "ssh://git@github.com/ducta-fg-dev/fg-sdk.git#4.1.4"
+"com.funtap.global.sdk": "ssh://git@github.com/Funtap-Global/fg-sdk-unity.git#4.1.4"
 ```
 
 Phần sau dấu `#` là **tag**. Đổi tag là đổi bản SDK.
